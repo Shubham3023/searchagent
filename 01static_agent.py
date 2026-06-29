@@ -20,7 +20,7 @@ def search(query:str) -> str:
     print(f"Search for query {query}")
     return "Bangalore weather is cold"
 
-llm = ChatOllama(model="qwen3:4b")
+llm = ChatOllama(model="qwen3.5:4b")
 tools = [search]
 agent = create_agent(model=llm, tools=tools)
 
